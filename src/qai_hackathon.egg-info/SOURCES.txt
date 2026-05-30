@@ -1,0 +1,13 @@
+README.md
+pyproject.toml
+src/qai_hackathon/__init__.py
+src/qai_hackathon/config.py
+src/qai_hackathon/smoke_test.py
+src/qai_hackathon.egg-info/PKG-INFO
+src/qai_hackathon.egg-info/SOURCES.txt
+src/qai_hackathon.egg-info/dependency_links.txt
+src/qai_hackathon.egg-info/top_level.txt
+src/qai_hackathon/baselines/__init__.py
+src/qai_hackathon/baselines/portfolio.py
+src/qai_hackathon/baselines/quantum.py
+src/qai_hackathon/baselines/risk.py
