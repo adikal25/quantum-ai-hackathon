@@ -7,6 +7,13 @@
 - [ ] Register the Jupyter kernel.
 - [ ] Copy `.env.example` to `.env`.
 - [ ] Run `python -m qai_hackathon.smoke_test`.
+- [ ] Run `python -m qai_hackathon.xpyq_la_health`.
+- [ ] Add `XPYQ_LA_API_KEY` to `.env`.
+- [ ] Run `python -m qai_hackathon.xpyq_la_examples`.
+- [ ] Run `python -m qai_hackathon.xpyq_la_examples all`.
+- [ ] Run `python -m qai_hackathon.xpyq_la_examples portfolio`.
+- [ ] Run `python -m qai_hackathon.xpyq_la_examples solve`.
+- [ ] Run `python -m qai_hackathon.xpyq_la_examples factor`.
 - [ ] Open `notebooks/00_local_baselines.ipynb` in JupyterLab.
 
 ## Event Access

@@ -3,6 +3,10 @@ pyproject.toml
 src/qai_hackathon/__init__.py
 src/qai_hackathon/config.py
 src/qai_hackathon/smoke_test.py
+src/qai_hackathon/xpyq_la_client.py
+src/qai_hackathon/xpyq_la_config.py
+src/qai_hackathon/xpyq_la_examples.py
+src/qai_hackathon/xpyq_la_health.py
 src/qai_hackathon.egg-info/PKG-INFO
 src/qai_hackathon.egg-info/SOURCES.txt
 src/qai_hackathon.egg-info/dependency_links.txt

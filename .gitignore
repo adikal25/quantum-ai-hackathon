@@ -4,6 +4,8 @@
 __pycache__/
 *.pyc
 .DS_Store
+build/
+*.egg-info/
 data/raw/
 reports/*.html
 reports/*.pdf
